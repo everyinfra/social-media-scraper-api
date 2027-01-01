@@ -4,7 +4,7 @@
 
 ## English
 
-This repo reads public Lobsters data with Python or curl. You can read the front page, the newest stories and a tag's stories, plus a story's details, its comments, and a user's profile. You need one EveryInfra API key and no platform account or cookie. These 5 capabilities cost $0.79 per 1,000 calls, and failed calls are not charged. All 6 capabilities: <https://everyinfra.com/en/lobsters-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=lobsters_en_intro>
+This repo reads public Lobsters data with Python or curl. You can read the front page, the newest stories and a tag's stories, plus a story's details, its comments, and a user's profile. You need one EveryInfra API key and no platform account or cookie. These 5 capabilities cost $0.79 per 1,000 calls, and failed synchronous calls are not charged. All 6 capabilities: <https://everyinfra.com/en/lobsters-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=lobsters_en_intro>
 
 ### Quick start
 
@@ -47,7 +47,7 @@ All capabilities use the same URL. Change `action` and `params` to call another 
 | `comments` | $0.79 |
 | `profile` | $0.79 |
 
-- Billing is per call, about $0.00079 each. Failed calls, parameter errors and authentication failures are not charged, and neither are empty results.
+- Billing is per call, about $0.00079 each. Failed synchronous calls, parameter errors, and authentication failures are not charged.
 - Each page fetched with `--pages` counts as one call.
 
 ### All endpoints and prices
@@ -173,7 +173,7 @@ Before release, we ran the 5 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 Lobsters 公开数据：读首页热门、最新帖子和标签下的帖子，帖子详情、评论和用户资料。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 5 个接口每千次 $0.79，失败不收费。这个平台全部 6 个接口：<https://everyinfra.com/lobsters-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=lobsters_zh_intro>
+本仓库用 Python 或 curl 读 Lobsters 公开数据：读首页热门、最新帖子和标签下的帖子，帖子详情、评论和用户资料。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 5 个接口每千次 $0.79，同步调用失败不收费。这个平台全部 6 个接口：<https://everyinfra.com/lobsters-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=lobsters_zh_intro>
 
 ### 快速开始
 
@@ -216,7 +216,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 | 评论 | `comments` | $0.79 |
 | 主页或对象详情 | `profile` | $0.79 |
 
-- 按调用次数计费，每次约 $0.00079。失败、参数错误和鉴权失败不收费，空结果也不收费。
+- 按调用次数计费，每次约 $0.00079。同步调用失败、参数错误和鉴权失败不收费。
 - `--pages` 翻的每一页算一次调用。
 
 ### 全部接口和价格

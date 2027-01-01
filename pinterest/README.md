@@ -4,7 +4,7 @@
 
 ## English
 
-This repo reads public Pinterest data with Python or curl. You can search Pins by keyword, read a single Pin, and look up an account's profile, Pins and boards. You need one EveryInfra API key and no platform account or cookie. These 5 capabilities cost $1.39 per 1,000 calls, and failed calls are not charged. All 35 capabilities: <https://everyinfra.com/en/pinterest-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=pinterest_en_intro>
+This repo reads public Pinterest data with Python or curl. You can search Pins by keyword, read a single Pin, and look up an account's profile, Pins and boards. You need one EveryInfra API key and no platform account or cookie. These 5 capabilities cost $1.39 per 1,000 calls, and failed synchronous calls are not charged. All 35 capabilities: <https://everyinfra.com/en/pinterest-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=pinterest_en_intro>
 
 ### Quick start
 
@@ -46,7 +46,7 @@ All capabilities use the same URL. Change `action` and `params` to call another 
 | `pin` | $1.39 |
 | `boards` | $1.39 |
 
-- Billing is per call, about $0.0014 each. Failed calls, parameter errors and authentication failures are not charged, and neither are empty results.
+- Billing is per call, about $0.0014 each. Failed synchronous calls, parameter errors, and authentication failures are not charged.
 - Prices for the other 2 Pinterest capabilities are on the platform page: <https://everyinfra.com/en/pinterest-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=pinterest_en_pricing>
 
 ### All endpoints and prices
@@ -221,7 +221,7 @@ Before release, we ran the 5 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 Pinterest 公开数据：按关键词搜 Pin，读单个 Pin，查账号资料、他发布的 Pin 和画板。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 5 个接口每千次 $1.39，失败不收费。这个平台全部 35 个接口：<https://everyinfra.com/pinterest-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=pinterest_zh_intro>
+本仓库用 Python 或 curl 读 Pinterest 公开数据：按关键词搜 Pin，读单个 Pin，查账号资料、他发布的 Pin 和画板。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 5 个接口每千次 $1.39，同步调用失败不收费。这个平台全部 35 个接口：<https://everyinfra.com/pinterest-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=pinterest_zh_intro>
 
 ### 快速开始
 
@@ -263,7 +263,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 | 单条 Pin | `pin` | $1.39 |
 | 画板列表 | `boards` | $1.39 |
 
-- 按调用次数计费，每次约 $0.0014。失败、参数错误和鉴权失败不收费，空结果也不收费。
+- 按调用次数计费，每次约 $0.0014。同步调用失败、参数错误和鉴权失败不收费。
 
 ### 全部接口和价格
 

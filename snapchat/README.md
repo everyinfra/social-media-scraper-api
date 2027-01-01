@@ -4,7 +4,7 @@
 
 ## English
 
-This repo reads public Snapchat data with Python or curl. You can read a public creator's profile, current public stories, Spotlight videos, and one video's details. You need one EveryInfra API key and no platform account or cookie. These 4 capabilities cost $1.39 per 1,000 calls, and failed calls are not charged. All 4 capabilities: <https://everyinfra.com/en/snapchat-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=snapchat_en_intro>
+This repo reads public Snapchat data with Python or curl. You can read a public creator's profile, current public stories, Spotlight videos, and one video's details. You need one EveryInfra API key and no platform account or cookie. These 4 capabilities cost $1.39 per 1,000 calls, and failed synchronous calls are not charged. All 4 capabilities: <https://everyinfra.com/en/snapchat-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=snapchat_en_intro>
 
 ### Quick start
 
@@ -44,7 +44,7 @@ All capabilities use the same URL. Change `action` and `params` to call another 
 | `user_posts` | $1.39 |
 | `video` | $1.39 |
 
-- Billing is per call, about $0.0014 each. Failed calls, parameter errors and authentication failures are not charged, and neither are empty results.
+- Billing is per call, about $0.0014 each. Failed synchronous calls, parameter errors, and authentication failures are not charged.
 
 ### All endpoints and prices
 
@@ -171,7 +171,7 @@ Before release, we ran the 4 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 Snapchat 公开数据：读公开创作者的资料、当前公开故事、Spotlight 视频列表和单条视频详情。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 4 个接口每千次 $1.39，失败不收费。这个平台全部 4 个接口：<https://everyinfra.com/snapchat-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=snapchat_zh_intro>
+本仓库用 Python 或 curl 读 Snapchat 公开数据：读公开创作者的资料、当前公开故事、Spotlight 视频列表和单条视频详情。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 4 个接口每千次 $1.39，同步调用失败不收费。这个平台全部 4 个接口：<https://everyinfra.com/snapchat-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=snapchat_zh_intro>
 
 ### 快速开始
 
@@ -211,7 +211,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 | 用户内容 | `user_posts` | $1.39 |
 | 视频详情 | `video` | $1.39 |
 
-- 按调用次数计费，每次约 $0.0014。失败、参数错误和鉴权失败不收费，空结果也不收费。
+- 按调用次数计费，每次约 $0.0014。同步调用失败、参数错误和鉴权失败不收费。
 
 ### 全部接口和价格
 

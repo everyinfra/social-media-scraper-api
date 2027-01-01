@@ -4,7 +4,7 @@
 
 ## English
 
-This repo reads public Product Hunt data with Python or curl. You can read the leaderboard and a product's details, launch comments, and user reviews. You need one EveryInfra API key and no platform account or cookie. These 4 capabilities cost $1.39 to $2.78 per 1,000 calls, and failed calls are not charged. All 4 capabilities: <https://everyinfra.com/en/producthunt-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=producthunt_en_intro>
+This repo reads public Product Hunt data with Python or curl. You can read the leaderboard and a product's details, launch comments, and user reviews. You need one EveryInfra API key and no platform account or cookie. These 4 capabilities cost $1.39 to $2.78 per 1,000 calls, and failed synchronous calls are not charged. All 4 capabilities: <https://everyinfra.com/en/producthunt-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=producthunt_en_intro>
 
 ### Quick start
 
@@ -43,7 +43,7 @@ All capabilities use the same URL. Change `action` and `params` to call another 
 | `comments` | $1.39 |
 | `reviews` | $1.39 |
 
-- Billing is per call, about $0.0014 to $0.0028 each. Failed calls, parameter errors and authentication failures are not charged, and neither are empty results.
+- Billing is per call, about $0.0014 to $0.0028 each. Failed synchronous calls, parameter errors, and authentication failures are not charged.
 
 ### All endpoints and prices
 
@@ -149,7 +149,7 @@ Before release, we ran the 4 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 Product Hunt 公开数据：读热榜，读产品资料、发布讨论和用户评价。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 4 个接口每千次 $1.39 到 $2.78，失败不收费。这个平台全部 4 个接口：<https://everyinfra.com/producthunt-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=producthunt_zh_intro>
+本仓库用 Python 或 curl 读 Product Hunt 公开数据：读热榜，读产品资料、发布讨论和用户评价。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 4 个接口每千次 $1.39 到 $2.78，同步调用失败不收费。这个平台全部 4 个接口：<https://everyinfra.com/producthunt-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=producthunt_zh_intro>
 
 ### 快速开始
 
@@ -188,7 +188,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 | 评论 | `comments` | $1.39 |
 | 评价 | `reviews` | $1.39 |
 
-- 按调用次数计费，每次约 $0.0014 到 $0.0028。失败、参数错误和鉴权失败不收费，空结果也不收费。
+- 按调用次数计费，每次约 $0.0014 到 $0.0028。同步调用失败、参数错误和鉴权失败不收费。
 
 ### 全部接口和价格
 

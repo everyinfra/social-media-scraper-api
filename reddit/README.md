@@ -4,7 +4,7 @@
 
 ## English
 
-This repo reads public Reddit data with Python or curl. You can search posts by keyword, read a single post and its comments, list a subreddit's posts, and look up a user's profile. You need one EveryInfra API key and no platform account or cookie. These 5 capabilities cost $0.56 to $0.79 per 1,000 calls, and failed calls are not charged. All 25 capabilities: <https://everyinfra.com/en/reddit-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=reddit_en_intro>
+This repo reads public Reddit data with Python or curl. You can search posts by keyword, read a single post and its comments, list a subreddit's posts, and look up a user's profile. You need one EveryInfra API key and no platform account or cookie. These 5 capabilities cost $0.56 to $0.79 per 1,000 calls, and failed synchronous calls are not charged. All 25 capabilities: <https://everyinfra.com/en/reddit-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=reddit_en_intro>
 
 ### Quick start
 
@@ -47,7 +47,7 @@ All capabilities use the same URL. Change `action` and `params` to call another 
 | `subreddit_posts` | $0.56 |
 | `profile` | $0.79 |
 
-- Billing is per call, about $0.00056 to $0.00079 each. Failed calls, parameter errors and authentication failures are not charged, and neither are empty results.
+- Billing is per call, about $0.00056 to $0.00079 each. Failed synchronous calls, parameter errors, and authentication failures are not charged.
 - Prices for the other 19 Reddit capabilities are on the platform page: <https://everyinfra.com/en/reddit-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=reddit_en_pricing>
 
 ### All endpoints and prices
@@ -197,7 +197,7 @@ Before release, we ran the 5 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 Reddit 公开数据：按关键词搜帖子，读单帖和评论，看社区（subreddit）帖子，查用户资料。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 5 个接口每千次 $0.56 到 $0.79，失败不收费。这个平台全部 25 个接口：<https://everyinfra.com/reddit-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=reddit_zh_intro>
+本仓库用 Python 或 curl 读 Reddit 公开数据：按关键词搜帖子，读单帖和评论，看社区（subreddit）帖子，查用户资料。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 5 个接口每千次 $0.56 到 $0.79，同步调用失败不收费。这个平台全部 25 个接口：<https://everyinfra.com/reddit-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=reddit_zh_intro>
 
 ### 快速开始
 
@@ -240,7 +240,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 | 社区帖子 | `subreddit_posts` | $0.56 |
 | 主页或对象详情 | `profile` | $0.79 |
 
-- 按调用次数计费，每次约 $0.00056 到 $0.00079。失败、参数错误和鉴权失败不收费，空结果也不收费。
+- 按调用次数计费，每次约 $0.00056 到 $0.00079。同步调用失败、参数错误和鉴权失败不收费。
 
 ### 全部接口和价格
 

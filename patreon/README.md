@@ -4,7 +4,7 @@
 
 ## English
 
-This repo reads public Patreon data with Python or curl. You can browse creators by category and read a creator's profile, membership tiers, and public posts. You need one EveryInfra API key and no platform account or cookie. These 3 capabilities cost $1.39 per 1,000 calls, and failed calls are not charged. All 4 capabilities: <https://everyinfra.com/en/patreon-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=patreon_en_intro>
+This repo reads public Patreon data with Python or curl. You can browse creators by category and read a creator's profile, membership tiers, and public posts. You need one EveryInfra API key and no platform account or cookie. These 3 capabilities cost $1.39 per 1,000 calls, and failed synchronous calls are not charged. All 4 capabilities: <https://everyinfra.com/en/patreon-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=patreon_en_intro>
 
 ### Quick start
 
@@ -42,7 +42,7 @@ All capabilities use the same URL. Change `action` and `params` to call another 
 | `profile` | $1.39 |
 | `user_posts` | $1.39 |
 
-- Billing is per call, about $0.0014 each. Failed calls, parameter errors and authentication failures are not charged, and neither are empty results.
+- Billing is per call, about $0.0014 each. Failed synchronous calls, parameter errors, and authentication failures are not charged.
 - `explore` is billed by the rows you ask for: every 20 rows count as one call, and blocks that come back with no rows are not charged.
 - `user_posts` is billed by the rows you ask for: every 20 rows count as one call, and blocks that come back with no rows are not charged.
 
@@ -136,7 +136,7 @@ Before release, we ran the 3 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 Patreon 公开数据：按分类浏览创作者，读创作者资料、会员档位和公开帖子。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 3 个接口每千次 $1.39，失败不收费。这个平台全部 4 个接口：<https://everyinfra.com/patreon-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=patreon_zh_intro>
+本仓库用 Python 或 curl 读 Patreon 公开数据：按分类浏览创作者，读创作者资料、会员档位和公开帖子。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 3 个接口每千次 $1.39，同步调用失败不收费。这个平台全部 4 个接口：<https://everyinfra.com/patreon-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=patreon_zh_intro>
 
 ### 快速开始
 
@@ -174,7 +174,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 | 主页或对象详情 | `profile` | $1.39 |
 | 用户内容 | `user_posts` | $1.39 |
 
-- 按调用次数计费，每次约 $0.0014。失败、参数错误和鉴权失败不收费，空结果也不收费。
+- 按调用次数计费，每次约 $0.0014。同步调用失败、参数错误和鉴权失败不收费。
 - `explore` 按要的条数计费，每 20 条算一次调用，没返回数据的部分不收费。
 - `user_posts` 按要的条数计费，每 20 条算一次调用，没返回数据的部分不收费。
 

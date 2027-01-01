@@ -4,7 +4,7 @@
 
 ## English
 
-This repo reads public LowEndTalk data with Python or curl. You can read the latest discussions and a category's discussions, plus a discussion's opening post and its comments. You need one EveryInfra API key and no platform account or cookie. These 4 capabilities cost $0.79 per 1,000 calls, and failed calls are not charged. All 4 capabilities: <https://everyinfra.com/en/lowendtalk-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=lowendtalk_en_intro>
+This repo reads public LowEndTalk data with Python or curl. You can read the latest discussions and a category's discussions, plus a discussion's opening post and its comments. You need one EveryInfra API key and no platform account or cookie. These 4 capabilities cost $0.79 per 1,000 calls, and failed synchronous calls are not charged. All 4 capabilities: <https://everyinfra.com/en/lowendtalk-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=lowendtalk_en_intro>
 
 ### Quick start
 
@@ -45,7 +45,7 @@ All capabilities use the same URL. Change `action` and `params` to call another 
 | `post_detail` | $0.79 |
 | `comments` | $0.79 |
 
-- Billing is per call, about $0.00079 each. Failed calls, parameter errors and authentication failures are not charged, and neither are empty results.
+- Billing is per call, about $0.00079 each. Failed synchronous calls, parameter errors, and authentication failures are not charged.
 - Each page fetched with `--pages` counts as one call.
 
 ### All endpoints and prices
@@ -147,7 +147,7 @@ Before release, we ran the 4 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 LowEndTalk 公开数据：读最新讨论和分类下的讨论，讨论正文和评论。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 4 个接口每千次 $0.79，失败不收费。这个平台全部 4 个接口：<https://everyinfra.com/lowendtalk-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=lowendtalk_zh_intro>
+本仓库用 Python 或 curl 读 LowEndTalk 公开数据：读最新讨论和分类下的讨论，讨论正文和评论。只需一把 EveryInfra API Key，不用平台账号和 Cookie。这 4 个接口每千次 $0.79，同步调用失败不收费。这个平台全部 4 个接口：<https://everyinfra.com/lowendtalk-api?utm_source=github&utm_medium=example_repo&utm_campaign=social-media-scraper-api&utm_content=lowendtalk_zh_intro>
 
 ### 快速开始
 
@@ -188,7 +188,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 | 内容详情 | `post_detail` | $0.79 |
 | 评论 | `comments` | $0.79 |
 
-- 按调用次数计费，每次约 $0.00079。失败、参数错误和鉴权失败不收费，空结果也不收费。
+- 按调用次数计费，每次约 $0.00079。同步调用失败、参数错误和鉴权失败不收费。
 - `--pages` 翻的每一页算一次调用。
 
 ### 全部接口和价格
