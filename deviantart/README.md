@@ -140,12 +140,12 @@ All parameters and fields: <https://everyinfra.com/en/deviantart-api/profile?utm
 
 Before release, we ran the 4 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py search "fantasy art" --out art.csv` | 2026-12-06 01:23 | 30 | $0.001389 |
-| `python main.py popular --out popular.csv` | 2026-12-06 01:24 | 24 | $0.001389 |
-| `python main.py gallery pixelbypixel --out gallery.csv` | 2026-12-06 01:24 | 7 | $0.001389 |
-| `python main.py artist pixelbypixel --out artist.json` | 2026-12-06 01:25 | 1 | $0.001389 |
+| `python main.py search "fantasy art" --out art.csv` | 2026-12-05 17:23 | 30 | $0.001389 |
+| `python main.py popular --out popular.csv` | 2026-12-05 17:24 | 24 | $0.001389 |
+| `python main.py gallery pixelbypixel --out gallery.csv` | 2026-12-05 17:24 | 7 | $0.001389 |
+| `python main.py artist pixelbypixel --out artist.json` | 2026-12-05 17:25 | 1 | $0.001389 |
 
 ## 中文
 

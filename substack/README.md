@@ -180,13 +180,13 @@ All parameters and fields: <https://everyinfra.com/en/substack-api/comments?utm_
 
 Before release, we ran the 5 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py search technology --out newsletters.csv` | 2026-11-29 19:15 | 10 | $0.001389 |
-| `python main.py newsletter https://astralcodexten.substack.com` | 2026-11-29 19:15 | 1 | $0.001389 |
-| `python main.py posts https://astralcodexten.substack.com --out posts.csv` | 2026-11-29 19:15 | 10 | $0.001389 |
-| `python main.py post "<post url>" --out post.json` | 2026-11-29 19:15 | 1 | $0.001389 |
-| `python main.py comments "<post url>" --out comments.csv` | 2026-11-29 19:16 | 20 | $0.001389 |
+| `python main.py search technology --out newsletters.csv` | 2026-11-29 11:15 | 10 | $0.001389 |
+| `python main.py newsletter https://astralcodexten.substack.com` | 2026-11-29 11:15 | 1 | $0.001389 |
+| `python main.py posts https://astralcodexten.substack.com --out posts.csv` | 2026-11-29 11:15 | 10 | $0.001389 |
+| `python main.py post "<post url>" --out post.json` | 2026-11-29 11:15 | 1 | $0.001389 |
+| `python main.py comments "<post url>" --out comments.csv` | 2026-11-29 11:16 | 20 | $0.001389 |
 
 ## 中文
 

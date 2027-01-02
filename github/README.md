@@ -198,13 +198,13 @@ All parameters and fields: <https://everyinfra.com/en/github-api/user_repositori
 
 Before release, we ran the 5 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py repo "https://github.com/facebook/react"` | 2026-11-25 13:17 | 1 | $0.000958 |
-| `python main.py issues "https://github.com/facebook/react" --out issues.csv` | 2026-11-25 13:17 | 30 | $0.000958 |
-| `python main.py contributors "https://github.com/facebook/react" --out contributors.csv` | 2026-11-25 13:18 | 30 | $0.000958 |
-| `python main.py user <username>` | 2026-11-25 13:18 | 1 | $0.000958 |
-| `python main.py repos <username> --out user_repos.csv` | 2026-11-25 13:18 | 30 | $0.000958 |
+| `python main.py repo "https://github.com/facebook/react"` | 2026-11-25 05:17 | 1 | $0.000958 |
+| `python main.py issues "https://github.com/facebook/react" --out issues.csv` | 2026-11-25 05:17 | 30 | $0.000958 |
+| `python main.py contributors "https://github.com/facebook/react" --out contributors.csv` | 2026-11-25 05:18 | 30 | $0.000958 |
+| `python main.py user <username>` | 2026-11-25 05:18 | 1 | $0.000958 |
+| `python main.py repos <username> --out user_repos.csv` | 2026-11-25 05:18 | 30 | $0.000958 |
 
 ## 中文
 

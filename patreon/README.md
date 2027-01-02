@@ -128,11 +128,11 @@ All parameters and fields: <https://everyinfra.com/en/patreon-api/user_posts?utm
 
 Before release, we ran the 3 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py explore podcasts --out creators.csv` | 2026-12-06 09:37 | 20 | $0.001389 |
-| `python main.py profile "<creator vanity>" --out profile.json` | 2026-12-06 09:37 | 1 | $0.001389 |
-| `python main.py posts "<creator vanity>" --out posts.csv` | 2026-12-06 09:37 | 20 | $0.001389 |
+| `python main.py explore podcasts --out creators.csv` | 2026-12-06 01:37 | 20 | $0.001389 |
+| `python main.py profile "<creator vanity>" --out profile.json` | 2026-12-06 01:37 | 1 | $0.001389 |
+| `python main.py posts "<creator vanity>" --out posts.csv` | 2026-12-06 01:37 | 20 | $0.001389 |
 
 ## 中文
 

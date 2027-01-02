@@ -138,12 +138,12 @@ All parameters and fields: <https://everyinfra.com/en/lowendtalk-api/comments?ut
 
 Before release, we ran the 4 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py latest --out latest.csv` | 2026-12-06 01:27 | 20 | $0.000792 |
-| `python main.py category offers --out offers.csv` | 2026-12-06 01:27 | 20 | $0.000792 |
-| `python main.py thread "<discussion url>" --out thread.json` | 2026-12-06 01:27 | 1 | $0.000792 |
-| `python main.py comments "<discussion url>" --out comments.csv` | 2026-12-06 01:27 | 29 | $0.000792 |
+| `python main.py latest --out latest.csv` | 2026-12-05 17:27 | 20 | $0.000792 |
+| `python main.py category offers --out offers.csv` | 2026-12-05 17:27 | 20 | $0.000792 |
+| `python main.py thread "<discussion url>" --out thread.json` | 2026-12-05 17:27 | 1 | $0.000792 |
+| `python main.py comments "<discussion url>" --out comments.csv` | 2026-12-05 17:27 | 29 | $0.000792 |
 
 ## 中文
 

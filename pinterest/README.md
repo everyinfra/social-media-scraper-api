@@ -211,13 +211,13 @@ All parameters and fields: <https://everyinfra.com/en/pinterest-api/boards?utm_s
 
 Before release, we ran the 5 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py search "camping gear" --out pins.csv` | 2026-11-25 12:36 | 20 | $0.001389 |
-| `python main.py user rei` | 2026-11-25 12:37 | 1 | $0.001389 |
-| `python main.py pins rei --out user_pins.csv` | 2026-11-25 12:37 | 20 | $0.001389 |
-| `python main.py pin "<pin url>" --out pin.json` | 2026-11-25 12:39 | 1 | $0.001389 |
-| `python main.py boards rei --out boards.csv` | 2026-11-25 12:38 | 19 | $0.001389 |
+| `python main.py search "camping gear" --out pins.csv` | 2026-11-25 04:36 | 20 | $0.001389 |
+| `python main.py user rei` | 2026-11-25 04:37 | 1 | $0.001389 |
+| `python main.py pins rei --out user_pins.csv` | 2026-11-25 04:37 | 20 | $0.001389 |
+| `python main.py pin "<pin url>" --out pin.json` | 2026-11-25 04:39 | 1 | $0.001389 |
+| `python main.py boards rei --out boards.csv` | 2026-11-25 04:38 | 19 | $0.001389 |
 
 ## 中文
 

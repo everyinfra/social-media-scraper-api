@@ -123,11 +123,11 @@ All parameters and fields: <https://everyinfra.com/en/medium-api/publication?utm
 
 Before release, we ran the 3 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py tag programming --out tag.csv` | 2026-11-29 19:10 | 9 | $0.001389 |
-| `python main.py author medium --out author.csv` | 2026-11-29 19:11 | 10 | $0.001389 |
-| `python main.py publication better-programming --out publication.csv` | 2026-11-29 19:11 | 10 | $0.001389 |
+| `python main.py tag programming --out tag.csv` | 2026-11-29 11:10 | 9 | $0.001389 |
+| `python main.py author medium --out author.csv` | 2026-11-29 11:11 | 10 | $0.001389 |
+| `python main.py publication better-programming --out publication.csv` | 2026-11-29 11:11 | 10 | $0.001389 |
 
 ## 中文
 

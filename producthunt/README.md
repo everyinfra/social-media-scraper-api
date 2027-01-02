@@ -140,12 +140,12 @@ All parameters and fields: <https://everyinfra.com/en/producthunt-api/reviews?ut
 
 Before release, we ran the 4 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py trending --out trending.csv` | 2026-11-29 19:17 | 20 | $0.001389 |
-| `python main.py product "<product url>" --out product.json` | 2026-11-29 19:18 | 1 | $0.002778 |
-| `python main.py comments "<product url>" --out comments.csv` | 2026-11-29 19:18 | 6 | $0.001389 |
-| `python main.py reviews https://www.producthunt.com/products/claude --out reviews.csv` | 2026-11-29 19:19 | 10 | $0.001389 |
+| `python main.py trending --out trending.csv` | 2026-11-29 11:17 | 20 | $0.001389 |
+| `python main.py product "<product url>" --out product.json` | 2026-11-29 11:18 | 1 | $0.002778 |
+| `python main.py comments "<product url>" --out comments.csv` | 2026-11-29 11:18 | 6 | $0.001389 |
+| `python main.py reviews https://www.producthunt.com/products/claude --out reviews.csv` | 2026-11-29 11:19 | 10 | $0.001389 |
 
 ## 中文
 

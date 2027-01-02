@@ -162,12 +162,12 @@ All parameters and fields: <https://everyinfra.com/en/snapchat-api/video?utm_sou
 
 Before release, we ran the 4 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py profile fcbarcelona` | 2026-11-29 19:20 | 1 | $0.001389 |
-| `python main.py stories fcbarcelona --out stories.csv` | 2026-11-29 19:20 | 203 | $0.001389 |
-| `python main.py posts fcbarcelona --out posts.csv` | 2026-11-29 19:20 | 16 | $0.001389 |
-| `python main.py video "<video url>" --out video.json` | 2026-11-29 19:21 | 1 | $0.001389 |
+| `python main.py profile fcbarcelona` | 2026-11-29 11:20 | 1 | $0.001389 |
+| `python main.py stories fcbarcelona --out stories.csv` | 2026-11-29 11:20 | 203 | $0.001389 |
+| `python main.py posts fcbarcelona --out posts.csv` | 2026-11-29 11:20 | 16 | $0.001389 |
+| `python main.py video "<video url>" --out video.json` | 2026-11-29 11:21 | 1 | $0.001389 |
 
 ## 中文
 

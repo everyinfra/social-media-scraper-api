@@ -274,13 +274,13 @@ All parameters and fields: <https://everyinfra.com/en/twitter-api/user_posts?utm
 
 Before release, we ran the 5 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py search "camping gear" --out posts.csv` | 2026-11-21 09:26 | 25 | $0.000792 |
-| `python main.py post <post_id> --out post.json` | 2026-11-21 09:26 | 1 | $0.000556 |
-| `python main.py replies <post_id> --out replies.csv` | 2026-11-21 09:26 | 14 | $0.000556 |
-| `python main.py user <username>` | 2026-11-21 09:27 | 1 | $0.000556 |
-| `python main.py posts <username> --out user_posts.csv` | 2026-11-21 09:27 | 20 | $0.000556 |
+| `python main.py search "camping gear" --out posts.csv` | 2026-11-21 01:26 | 25 | $0.000792 |
+| `python main.py post <post_id> --out post.json` | 2026-11-21 01:26 | 1 | $0.000556 |
+| `python main.py replies <post_id> --out replies.csv` | 2026-11-21 01:26 | 14 | $0.000556 |
+| `python main.py user <username>` | 2026-11-21 01:27 | 1 | $0.000556 |
+| `python main.py posts <username> --out user_posts.csv` | 2026-11-21 01:27 | 20 | $0.000556 |
 
 ## 中文
 

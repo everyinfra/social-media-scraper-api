@@ -134,11 +134,11 @@ All parameters and fields: <https://everyinfra.com/en/discord-api/server?utm_sou
 
 Before release, we ran the 3 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py search gaming --out servers.csv` | 2026-11-29 19:27 | 20 | $0.001389 |
-| `python main.py directory --out directory.csv` | 2026-11-29 19:28 | 20 | $0.001389 |
-| `python main.py server discord.gg/limewire` | 2026-11-29 19:28 | 1 | $0.001389 |
+| `python main.py search gaming --out servers.csv` | 2026-11-29 11:27 | 20 | $0.001389 |
+| `python main.py directory --out directory.csv` | 2026-11-29 11:28 | 20 | $0.001389 |
+| `python main.py server discord.gg/limewire` | 2026-11-29 11:28 | 1 | $0.001389 |
 
 ## 中文
 

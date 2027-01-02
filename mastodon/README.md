@@ -147,12 +147,12 @@ All parameters and fields: <https://everyinfra.com/en/mastodon-api/trending?utm_
 
 Before release, we ran the 4 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py profile Gargron` | 2026-12-06 09:42 | 1 | $0.001389 |
-| `python main.py posts Gargron --out posts.csv` | 2026-12-06 09:42 | 20 | $0.001389 |
-| `python main.py hashtag photography --out hashtag.csv` | 2026-12-06 09:43 | 20 | $0.001389 |
-| `python main.py trending --out trending.csv` | 2026-12-06 09:43 | 20 | $0.001389 |
+| `python main.py profile Gargron` | 2026-12-06 01:42 | 1 | $0.001389 |
+| `python main.py posts Gargron --out posts.csv` | 2026-12-06 01:42 | 20 | $0.001389 |
+| `python main.py hashtag photography --out hashtag.csv` | 2026-12-06 01:43 | 20 | $0.001389 |
+| `python main.py trending --out trending.csv` | 2026-12-06 01:43 | 20 | $0.001389 |
 
 ## 中文
 

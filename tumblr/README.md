@@ -119,11 +119,11 @@ All parameters and fields: <https://everyinfra.com/en/tumblr-api/user_posts?utm_
 
 Before release, we ran the 3 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py tag photography --out tag.csv` | 2026-12-06 09:36 | 20 | $0.012792 |
-| `python main.py blog "<blog name>"` | 2026-12-06 09:36 | 1 | $0.001389 |
-| `python main.py posts "<blog name>" --out posts.csv` | 2026-12-06 09:36 | 20 | $0.012792 |
+| `python main.py tag photography --out tag.csv` | 2026-12-06 01:36 | 20 | $0.012792 |
+| `python main.py blog "<blog name>"` | 2026-12-06 01:36 | 1 | $0.001389 |
+| `python main.py posts "<blog name>" --out posts.csv` | 2026-12-06 01:36 | 20 | $0.012792 |
 
 ## 中文
 

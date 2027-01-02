@@ -147,11 +147,11 @@ All parameters and fields: <https://everyinfra.com/en/lemmy-api/comments?utm_sou
 
 Before release, we ran the 3 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py search linux --out search.csv` | 2026-12-06 09:45 | 20 | $0.001389 |
-| `python main.py community technology --out community.csv` | 2026-12-06 09:45 | 20 | $0.001389 |
-| `python main.py comments technology --out comments.csv` | 2026-12-06 09:45 | 10 | $0.001389 |
+| `python main.py search linux --out search.csv` | 2026-12-06 01:45 | 20 | $0.001389 |
+| `python main.py community technology --out community.csv` | 2026-12-06 01:45 | 20 | $0.001389 |
+| `python main.py comments technology --out comments.csv` | 2026-12-06 01:45 | 10 | $0.001389 |
 
 ## 中文
 

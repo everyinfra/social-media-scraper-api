@@ -130,11 +130,11 @@ All parameters and fields: <https://everyinfra.com/en/telegram-api/search?utm_so
 
 Before release, we ran the 3 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py channel durov` | 2026-11-25 15:32 | 1 | $0.000556 |
-| `python main.py posts durov --out posts.csv` | 2026-11-25 13:21 | 20 | $0.000556 |
-| `python main.py search bitcoin --out messages.csv` | 2026-11-25 13:21 | 20 | $0.000556 |
+| `python main.py channel durov` | 2026-11-25 07:32 | 1 | $0.000556 |
+| `python main.py posts durov --out posts.csv` | 2026-11-25 05:21 | 20 | $0.000556 |
+| `python main.py search bitcoin --out messages.csv` | 2026-11-25 05:21 | 20 | $0.000556 |
 
 ## 中文
 

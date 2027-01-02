@@ -148,12 +148,12 @@ All parameters and fields: <https://everyinfra.com/en/bluesky-api/search_people?
 
 Before release, we ran the 4 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py profile bsky.app` | 2026-11-29 19:14 | 1 | $0.001389 |
-| `python main.py posts bsky.app --out posts.csv` | 2026-11-29 19:14 | 20 | $0.001389 |
-| `python main.py followers bsky.app --out followers.csv` | 2026-11-29 19:14 | 30 | $0.001389 |
-| `python main.py people journalist --out people.csv` | 2026-11-29 19:14 | 20 | $0.001389 |
+| `python main.py profile bsky.app` | 2026-11-29 11:14 | 1 | $0.001389 |
+| `python main.py posts bsky.app --out posts.csv` | 2026-11-29 11:14 | 20 | $0.001389 |
+| `python main.py followers bsky.app --out followers.csv` | 2026-11-29 11:14 | 30 | $0.001389 |
+| `python main.py people journalist --out people.csv` | 2026-11-29 11:14 | 20 | $0.001389 |
 
 ## 中文
 

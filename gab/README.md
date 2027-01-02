@@ -142,12 +142,12 @@ All parameters and fields: <https://everyinfra.com/en/gab-api/replies?utm_source
 
 Before release, we ran the 4 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py profile a --out profile.json` | 2026-12-06 01:25 | 1 | $0.001389 |
-| `python main.py posts a --out posts.csv` | 2026-12-06 01:25 | 8 | $0.001389 |
-| `python main.py post "<post url>" --out post.json` | 2026-12-06 01:25 | 1 | $0.001389 |
-| `python main.py replies "<post url>" --out replies.csv` | 2026-12-06 01:26 | 19 | $0.001389 |
+| `python main.py profile a --out profile.json` | 2026-12-05 17:25 | 1 | $0.001389 |
+| `python main.py posts a --out posts.csv` | 2026-12-05 17:25 | 8 | $0.001389 |
+| `python main.py post "<post url>" --out post.json` | 2026-12-05 17:25 | 1 | $0.001389 |
+| `python main.py replies "<post url>" --out replies.csv` | 2026-12-05 17:26 | 19 | $0.001389 |
 
 ## 中文
 

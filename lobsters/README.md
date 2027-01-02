@@ -163,13 +163,13 @@ All parameters and fields: <https://everyinfra.com/en/lobsters-api/profile?utm_s
 
 Before release, we ran the 5 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py hot --out hot.csv` | 2026-12-06 01:26 | 25 | $0.000792 |
-| `python main.py tag rust --out tag.csv` | 2026-12-06 01:26 | 25 | $0.000792 |
-| `python main.py story "<story url>" --out story.json` | 2026-12-06 01:26 | 1 | $0.000792 |
-| `python main.py comments "<story url>" --out comments.csv` | 2026-12-06 01:26 | 110 | $0.000792 |
-| `python main.py user jcs --out user.json` | 2026-12-06 01:26 | 1 | $0.000792 |
+| `python main.py hot --out hot.csv` | 2026-12-05 17:26 | 25 | $0.000792 |
+| `python main.py tag rust --out tag.csv` | 2026-12-05 17:26 | 25 | $0.000792 |
+| `python main.py story "<story url>" --out story.json` | 2026-12-05 17:26 | 1 | $0.000792 |
+| `python main.py comments "<story url>" --out comments.csv` | 2026-12-05 17:26 | 110 | $0.000792 |
+| `python main.py user jcs --out user.json` | 2026-12-05 17:26 | 1 | $0.000792 |
 
 ## 中文
 

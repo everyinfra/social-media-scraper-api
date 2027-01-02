@@ -187,13 +187,13 @@ All parameters and fields: <https://everyinfra.com/en/reddit-api/profile?utm_sou
 
 Before release, we ran the 5 commands in Quick start against the live API with this repo's code.
 
-| Command | Time (Singapore, UTC+8) | Rows | Charged |
+| Command | Time (UTC) | Rows | Charged |
 |---|---|---|---|
-| `python main.py search "camping gear" --out posts.csv` | 2026-11-25 12:12 | 7 | $0.000792 |
-| `python main.py post "<post url>" --out post.json` | 2026-11-25 12:13 | 1 | $0.000556 |
-| `python main.py comments "<post url>" --out comments.csv` | 2026-11-25 12:13 | 10 | $0.000792 |
-| `python main.py subreddit CampingGear --out subreddit_posts.csv` | 2026-11-25 12:14 | 10 | $0.000556 |
-| `python main.py user <username>` | 2026-11-25 12:14 | 1 | $0.000792 |
+| `python main.py search "camping gear" --out posts.csv` | 2026-11-25 04:12 | 7 | $0.000792 |
+| `python main.py post "<post url>" --out post.json` | 2026-11-25 04:13 | 1 | $0.000556 |
+| `python main.py comments "<post url>" --out comments.csv` | 2026-11-25 04:13 | 10 | $0.000792 |
+| `python main.py subreddit CampingGear --out subreddit_posts.csv` | 2026-11-25 04:14 | 10 | $0.000556 |
+| `python main.py user <username>` | 2026-11-25 04:14 | 1 | $0.000792 |
 
 ## 中文
 
