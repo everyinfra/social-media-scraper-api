@@ -365,7 +365,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 
 发布前用本仓的代码对线上接口跑过一遍，命令就是「快速开始」里的 5 条。
 
-| 命令 | 时间（新加坡时间） | 返回条数 | 扣费 |
+| 命令 | 时间（UTC+8） | 返回条数 | 扣费 |
 |---|---|---|---|
 | `python main.py search technology --out newsletters.csv` | 2026-11-29 19:15 | 10 | $0.001389 |
 | `python main.py newsletter https://astralcodexten.substack.com` | 2026-11-29 19:15 | 1 | $0.001389 |

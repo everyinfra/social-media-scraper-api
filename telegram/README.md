@@ -263,7 +263,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 
 发布前用本仓的代码对线上接口跑过一遍，命令就是「快速开始」里的 3 条。
 
-| 命令 | 时间（新加坡时间） | 返回条数 | 扣费 |
+| 命令 | 时间（UTC+8） | 返回条数 | 扣费 |
 |---|---|---|---|
 | `python main.py channel durov` | 2026-11-25 15:32 | 1 | $0.000556 |
 | `python main.py posts durov --out posts.csv` | 2026-11-25 13:21 | 20 | $0.000556 |

@@ -299,7 +299,7 @@ curl -X POST https://api.everyinfra.com/api/v1/social \
 
 发布前用本仓的代码对线上接口跑过一遍，命令就是「快速开始」里的 4 条。
 
-| 命令 | 时间（新加坡时间） | 返回条数 | 扣费 |
+| 命令 | 时间（UTC+8） | 返回条数 | 扣费 |
 |---|---|---|---|
 | `python main.py profile Gargron` | 2026-12-06 09:42 | 1 | $0.001389 |
 | `python main.py posts Gargron --out posts.csv` | 2026-12-06 09:42 | 20 | $0.001389 |
